@@ -10,7 +10,7 @@
     "iconUrl": "https://exclusive-content-hub.xyz/icon.png",
     "splashImageUrl": "https://exclusive-content-hub.xyz/splash.png",
     "splashBackgroundColor": "#0a1929",
-    "homeUrl": "https://exclusive-content-hub.xyz",
-    "webhookUrl": "https://api.exclusive-content-hub.xyz/webhook/farcaster"
+    "homeUrl": "https://app-24a87afb-maqi.vercel.app",
+    "webhookUrl": "https://app-24a87afb-maqi.vercel.app/api/webhook"
   }
 }

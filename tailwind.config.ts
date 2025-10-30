@@ -12,26 +12,24 @@ const config: Config = {
         bg: 'var(--color-bg)',
         fg: 'var(--color-fg)',
         surface: 'var(--color-surface)',
-        primary: 'var(--color-primary)',
         accent: 'var(--color-accent)',
+        'accent-light': 'var(--color-accent-light)',
         success: 'var(--color-success)',
         warning: 'var(--color-warning)',
         danger: 'var(--color-danger)',
       },
       borderRadius: {
-        sm: 'var(--radius-sm)',
-        md: 'var(--radius-md)',
-        lg: 'var(--radius-lg)',
+        sm: '6px',
+        md: '10px',
+        lg: '16px',
       },
-      spacing: {
-        xs: 'var(--spacing-xs)',
-        sm: 'var(--spacing-sm)',
-        md: 'var(--spacing-md)',
-        lg: 'var(--spacing-lg)',
-        xl: 'var(--spacing-xl)',
+      boxShadow: {
+        card: '0 8px 24px hsla(221, 83%, 53%, 0.12)',
+        button: '0 2px 8px rgba(0, 0, 0, 0.2)',
       },
     },
   },
   plugins: [],
 }
+
 export default config

@@ -4,26 +4,14 @@
 
 :root {
   /* BASE Theme - Dark blue background, Base blue accents */
-  --color-bg: #0a1929;
-  --color-fg: #e3f2fd;
-  --color-surface: #1a2332;
-  --color-primary: #0052ff;
-  --color-accent: #1976d2;
-  --color-success: #4caf50;
-  --color-warning: #ff9800;
-  --color-danger: #f44336;
-  
-  /* Spacing */
-  --spacing-xs: 4px;
-  --spacing-sm: 8px;
-  --spacing-md: 12px;
-  --spacing-lg: 20px;
-  --spacing-xl: 32px;
-  
-  /* Border Radius */
-  --radius-sm: 6px;
-  --radius-md: 10px;
-  --radius-lg: 16px;
+  --color-bg: hsl(220, 40%, 8%);
+  --color-fg: hsl(210, 40%, 98%);
+  --color-surface: hsl(220, 35%, 12%);
+  --color-accent: #0052ff;
+  --color-accent-light: hsl(221, 100%, 60%);
+  --color-success: hsl(140, 60%, 50%);
+  --color-warning: hsl(40, 90%, 60%);
+  --color-danger: hsl(0, 70%, 50%);
 }
 
 * {
@@ -53,36 +41,62 @@ a {
   text-decoration: none;
 }
 
-@layer components {
-  .card {
-    @apply rounded-lg p-md;
-    background-color: var(--color-surface);
-    border: 1px solid rgba(255, 255, 255, 0.1);
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
   }
-  
-  .btn {
-    @apply px-lg py-md rounded-md font-semibold transition-all duration-200;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-surface);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-accent);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-accent-light);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
   }
-  
-  .btn-primary {
-    @apply btn;
-    background-color: var(--color-primary);
-    color: white;
+  to {
+    opacity: 1;
+    transform: translateY(0);
   }
-  
-  .btn-primary:hover {
-    background-color: var(--color-accent);
-    transform: translateY(-1px);
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.3s ease-out;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -1000px 0;
   }
-  
-  .btn-secondary {
-    @apply btn;
-    background-color: var(--color-surface);
-    color: var(--color-fg);
-    border: 1px solid rgba(255, 255, 255, 0.2);
+  100% {
+    background-position: 1000px 0;
   }
-  
-  .btn-secondary:hover {
-    border-color: var(--color-primary);
-  }
+}
+
+.animate-shimmer {
+  animation: shimmer 2s infinite linear;
+  background: linear-gradient(
+    to right,
+    var(--color-surface) 4%,
+    var(--color-accent) 25%,
+    var(--color-surface) 36%
+  );
+  background-size: 1000px 100%;
 }

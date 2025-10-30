@@ -7,10 +7,24 @@
   "frame": {
     "version": "next",
     "name": "Exclusive Content Hub",
+    "homeUrl": "https://exclusive-content-hub.xyz",
     "iconUrl": "https://exclusive-content-hub.xyz/icon.png",
     "splashImageUrl": "https://exclusive-content-hub.xyz/splash.png",
-    "splashBackgroundColor": "#0a1929",
-    "homeUrl": "https://app-24a87afb-maqi.vercel.app",
-    "webhookUrl": "https://app-24a87afb-maqi.vercel.app/api/webhook"
+    "splashBackgroundColor": "#0f1419",
+    "webhookUrl": "https://api.exclusive-content-hub.xyz/webhook/farcaster",
+    "subtitle": "Unlock premium content on Base",
+    "description": "Discover and unlock exclusive content from top creators. Pay once, access forever. Built on Base for seamless transactions.",
+    "screenshotUrls": [
+      "https://exclusive-content-hub.xyz/screenshot1.png",
+      "https://exclusive-content-hub.xyz/screenshot2.png",
+      "https://exclusive-content-hub.xyz/screenshot3.png"
+    ],
+    "primaryCategory": "social",
+    "tags": ["content", "creator", "paywall", "base", "web3"],
+    "heroImageUrl": "https://exclusive-content-hub.xyz/hero.png",
+    "tagline": "Unlock exclusive content instantly",
+    "ogTitle": "Exclusive Content Hub - Premium Content on Base",
+    "ogDescription": "Unlock and monetize premium content directly within Farcaster via Base Mini App",
+    "ogImageUrl": "https://exclusive-content-hub.xyz/og-image.png"
   }
 }
